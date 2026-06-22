@@ -1,0 +1,17 @@
+{
+  "project": "zj-00011-folk-trip-heatmap",
+  "theme": "分析端午短途游、民俗体验、赛事活动和清凉避暑玩法热度。",
+  "starter": true,
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "示例记录一",
+      "status": "pending"
+    },
+    {
+      "id": "sample-002",
+      "name": "示例记录二",
+      "status": "review"
+    }
+  ]
+}
